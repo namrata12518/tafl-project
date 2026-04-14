@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Automata Simulator</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <script src="https://unpkg.com/vis-network/standalone/umd/vis-network.min.js"></script>
+</head>
+
+<body>
+
+<div class="wrapper">
+
+  <h1>Automata Simulator</h1>
+
+  <div class="grid">
+
+    <div class="section">
+      <label>States</label>
+      <input id="states" placeholder="q0, q1, q2">
+
+      <label>Start State</label>
+      <input id="start" placeholder="q0">
+
+      <label>Accept States</label>
+      <input id="accept" placeholder="q1">
+    </div>
+
+    <div class="section">
+      <label>Transitions</label>
+      <textarea id="transitions" placeholder="q0,a=q1&#10;q1,b=q0"></textarea>
+    </div>
+
+    <div class="section">
+      <label>Input String</label>
+      <input id="inputString" placeholder="Enter input">
+      <button onclick="simulate()">Run Simulation</button>
+    </div>
+
+    <div class="section output">
+      <label>Steps</label>
+      <div id="steps"></div>
+      <div id="result"></div>
+    </div>
+
+  </div>
+
+  <div class="graph-section">
+    <div id="network"></div>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
